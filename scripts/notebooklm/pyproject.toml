@@ -1,0 +1,8 @@
+[project]
+name = "saf-notebooklm"
+version = "0.1.0"
+description = "NotebookLM automation scripts for SAF"
+requires-python = ">=3.10"
+dependencies = [
+    "notebooklm-py[browser]",
+]
